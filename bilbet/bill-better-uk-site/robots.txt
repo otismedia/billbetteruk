@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://www.billbetteruk.co.uk/sitemap.xml
